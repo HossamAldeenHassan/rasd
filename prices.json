@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:24:15.118Z",
+  "updated_at": "2026-12-06T19:09:35.146Z",
   "source": "amazon.eg",
   "note": "لو السعر null يبقى القراءة فشلت. راجع الحالة.",
   "products": [
@@ -7,12 +7,12 @@
       "id": "B0HJ9SHXBS",
       "name": "iPhone 18 Pro Max 256GB Burgundy",
       "url": "https://www.amazon.eg/-/en/dp/B0HJ9SHXBS",
-      "title": "iPhone 18 Pro Max 256GB Burgundy",
-      "price": 115800,
-      "currency": "EGP",
-      "status": "ok",
-      "note": "",
-      "checked_at": "2026-12-06T18:24:15.118Z"
+      "title": "",
+      "price": null,
+      "currency": null,
+      "status": "blocked",
+      "note": "blocked",
+      "checked_at": "2026-12-06T19:09:35.146Z"
     }
   ]
 }

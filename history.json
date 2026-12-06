@@ -7,5 +7,14 @@
     "price": 115800,
     "currency": "EGP",
     "status": "ok"
+  },
+  {
+    "date": "2026-12-06",
+    "ts": "2026-12-06T19:09:35.146Z",
+    "id": "B0HJ9SHXBS",
+    "name": "iPhone 18 Pro Max 256GB Burgundy",
+    "price": null,
+    "currency": null,
+    "status": "blocked"
   }
 ]
