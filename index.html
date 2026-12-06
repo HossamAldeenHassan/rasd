@@ -300,6 +300,56 @@ html[data-theme="dark"] .btn{color:#08241d}
 }
 .foot b{font-weight:800; color:var(--ink-2); letter-spacing:-.1px}
 
+
+/* ---------- add product ---------- */
+.addbar{display:flex; flex-direction:column; gap:10px; margin:-4px 0 18px}
+.addbar__open{
+  align-self:flex-start; display:inline-flex; align-items:center; gap:8px;
+  padding:9px 15px 9px 13px; border-radius:12px; border:1px dashed var(--line);
+  color:var(--ink-2); font-size:13px; font-weight:700; background:transparent;
+  transition:border-color .2s var(--ease), color .2s var(--ease), background-color .2s var(--ease), transform .2s var(--ease);
+}
+.addbar__open:hover{border-color:var(--accent-line); color:var(--accent-ink); background:var(--accent-soft); transform:translateY(-1px)}
+.addbar__open svg{width:15px; height:15px}
+.addform{
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px; padding:10px;
+  border:1px solid var(--line); background:var(--card); border-radius:16px; box-shadow:var(--shadow);
+  animation:rise .35s var(--ease) both;
+}
+.addform__field{position:relative; flex:1 1 240px; display:flex; align-items:center; min-width:0}
+.addform__field svg{position:absolute; inset-inline-start:12px; width:16px; height:16px; color:var(--muted); pointer-events:none}
+.addform input{
+  width:100%; height:44px; padding-inline:38px 12px; border-radius:11px;
+  border:1px solid var(--line-2); background:var(--bg); color:var(--ink);
+  font-size:13.5px; font-weight:500;
+}
+.addform input::placeholder{color:var(--muted); font-weight:400}
+.addform input:focus{outline:none; border-color:var(--accent-line); box-shadow:0 0 0 3px var(--accent-soft)}
+.addform__actions{display:flex; gap:8px; flex:0 0 auto}
+.addform .btn{padding:11px 16px; font-size:13px}
+.addform .btn[aria-busy="true"]{opacity:.75; pointer-events:none}
+.spin{width:13px; height:13px; border-radius:50%; border:2px solid currentColor; border-top-color:transparent; animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.addmsg{display:flex; gap:9px; align-items:flex-start; padding:11px 13px; border-radius:13px; font-size:12.5px; font-weight:600; line-height:1.65}
+.addmsg svg{width:15px; height:15px; flex:none; margin-top:2px}
+.addmsg--err{background:var(--warn-soft); color:var(--warn); border:1px solid color-mix(in srgb,var(--warn) 22%,transparent)}
+.addmsg--ok{background:var(--accent-soft); color:var(--accent-ink); border:1px solid var(--accent-line)}
+.addnote{font-size:11.5px; color:var(--muted); font-weight:500; padding:0 2px}
+
+/* added products */
+.chip--mine{background:var(--bg-soft); color:var(--ink-2); border-color:var(--line); gap:5px}
+.chip--mine i{width:5px; height:5px; border-radius:50%; background:var(--accent); display:inline-block}
+.card__del{
+  position:absolute; inset-block-start:10px; inset-inline-end:10px; z-index:2;
+  width:30px; height:30px; border-radius:10px; display:grid; place-items:center;
+  background:color-mix(in srgb, var(--card) 86%, transparent); border:1px solid var(--line);
+  color:var(--muted); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
+  transition:color .2s var(--ease), border-color .2s var(--ease), background-color .2s var(--ease);
+}
+.card__del:hover{color:#b3261e; border-color:#b3261e55; background:var(--card)}
+.card__del svg{width:14px; height:14px}
+.card--new{border-color:var(--accent-line); box-shadow:0 0 0 3px var(--accent-soft), var(--shadow-lift)}
+
 /* ---------- responsive ---------- */
 @media (min-width:560px){
   .controls{flex-direction:row; align-items:center; gap:12px}
@@ -364,6 +414,25 @@ html[data-theme="dark"] .btn{color:#08241d}
     </div>
   </section>
 
+  <div class="addbar" id="addBar" hidden>
+    <button class="addbar__open" id="addToggle" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      <span>ضيف منتج</span>
+    </button>
+    <form class="addform" id="addForm" hidden novalidate>
+      <div class="addform__field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        <input id="addUrl" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="الصق لينك منتج من سعرلي أو راية شوب أو البدر">
+      </div>
+      <div class="addform__actions">
+        <button class="btn" id="addSubmit" type="submit">أضف</button>
+        <button class="btn btn--ghost" id="addCancel" type="button">إلغاء</button>
+      </div>
+      <div class="addnote" style="flex-basis:100%">بنجيب الأسعار من سعرلي وراية شوب والبدر جروب. اللينك بيتبعت لسيرفر رصد وبس، ومفيش حاجة بتتحفظ عليه.</div>
+    </form>
+    <div class="addmsg" id="addMsg" hidden></div>
+  </div>
+
   <div class="result-line" id="resultLine" hidden></div>
   <main id="content" aria-live="polite">
     <div class="grid" id="skeletonGrid"></div>
@@ -387,6 +456,8 @@ html[data-theme="dark"] .btn{color:#08241d}
   var $ = function (id) { return document.getElementById(id); };
   var nf = new Intl.NumberFormat('ar-EG', { maximumFractionDigits: 0 });
   var pf = new Intl.NumberFormat('ar-EG', { style: 'percent', maximumFractionDigits: 0 });
+  var WORKER = 'https://rasd-api.hossamkillua.workers.dev';
+  var ADD_KEY = 'rasd-added-v1';
   var TZ = 'Africa/Cairo';
   var timeFmt = new Intl.DateTimeFormat('ar-EG', { hour: 'numeric', minute: '2-digit', timeZone: TZ });
   var dayFmt = new Intl.DateTimeFormat('ar-EG', { day: 'numeric', month: 'long', timeZone: TZ });
@@ -403,7 +474,8 @@ html[data-theme="dark"] .btn{color:#08241d}
     demo: false,
     storeCount: 0,
     fileName: '',
-    error: ''
+    error: '',
+    added: []
   };
 
   /* ---------- tiny helpers ---------- */
@@ -532,6 +604,8 @@ html[data-theme="dark"] .btn{color:#08241d}
       priciest: priciest,
       savings: savings,
       savingsPct: priciest && priciest.price > 0 ? savings / priciest.price : 0,
+      added: !!p.added,
+      addedAt: toNum(p.addedAt) || 0,
       letter: (p.name || p.title || '؟').toString().trim().charAt(0) || '؟'
     };
   }
@@ -569,7 +643,7 @@ html[data-theme="dark"] .btn{color:#08241d}
       render();
       return;
     }
-    state.products = list.map(normalizeProduct).filter(Boolean);
+    state.products = list.map(normalizeProduct).filter(Boolean).concat(addedProducts());
     state.history = buildHistory(historyRaw);
     var t = Date.parse((prices && prices.updated_at) || '');
     state.updatedAt = isFinite(t) ? t : null;
@@ -580,6 +654,154 @@ html[data-theme="dark"] .btn{color:#08241d}
     state.view = 'ready';
     state.error = '';
     render();
+  }
+
+
+  /* ---------- user-added products ---------- */
+  function loadAdded() {
+    try {
+      var raw = localStorage.getItem(ADD_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr : [];
+    } catch (e) { return []; }
+  }
+  function saveAdded(list) {
+    try { localStorage.setItem(ADD_KEY, JSON.stringify(list)); } catch (e) {}
+  }
+  function addedProducts() {
+    return state.added.map(function (p) {
+      var n = normalizeProduct(p);
+      if (n) n.added = true;
+      return n;
+    }).filter(Boolean);
+  }
+  function hashUrl(s) {
+    var h = 5381;
+    for (var i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  }
+  function hostOf(u) {
+    try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; }
+  }
+  function errorCopy(data, url) {
+    var code = (data && data.error) || 'fetch-failed';
+    var host = hostOf(url);
+    if (/ts3era\.com/i.test(host)) {
+      return 'لينك تسعيرة (ts3era) مش مدعوم في الإضافة — سيرفرنا بياخد 403 من الموقع. جرّب تلزق لينك المنتج نفسه من سعرلي (sa3arly.com) وهنجيبه على طول.';
+    }
+    if (code === 'unsupported-host') {
+      return 'المتجر ده مش مدعوم في الإضافة لسه' + (host ? ' (' + host + ')' : '') + '. المدعوم دلوقتي: سعرلي، راية شوب، البدر جروب.';
+    }
+    if (code === 'no-price') return 'وصلنا لصفحة المنتج بس مقدرناش نقرا السعر منها. جرّب لينك تاني.';
+    if (code === 'bad-url' || code === 'missing-url') return 'اللينك مش مظبوط. الصق لينك منتج كامل من المتصفح.';
+    if (code === 'fetch-failed') return 'المتجر ماردّش على السيرفر. جرّب تاني بعد شوية.';
+    if (code === 'http-403') return 'المتجر رفض الطلب (403). جرّب متجر تاني من المدعومين.';
+    return (data && data.message) || 'حصلت مشكلة وإحنا بنجيب السعر. جرّب تاني.';
+  }
+
+  function addMsg(kind, html) {
+    var box = $('addMsg');
+    if (!box) return;
+    box.className = 'addmsg addmsg--' + kind;
+    box.innerHTML = (kind === 'ok'
+      ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></svg>'
+      : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4.5M12 16h.01"/></svg>') +
+      '<span>' + html + '</span>';
+    box.hidden = false;
+    clearTimeout(addMsg._t);
+    if (kind === 'ok') addMsg._t = setTimeout(function () { box.hidden = true; }, 7000);
+  }
+  function clearAddMsg() {
+    var box = $('addMsg');
+    if (box) { box.hidden = true; box.innerHTML = ''; }
+  }
+  function openAddForm() {
+    $('addToggle').hidden = true;
+    $('addForm').hidden = false;
+    clearAddMsg();
+    var input = $('addUrl');
+    if (input) { input.focus(); }
+  }
+  function closeAddForm() {
+    $('addForm').hidden = true;
+    $('addToggle').hidden = false;
+    var input = $('addUrl');
+    if (input) input.value = '';
+  }
+  function setAddBusy(busy) {
+    var btn = $('addSubmit');
+    if (!btn) return;
+    btn.setAttribute('aria-busy', busy ? 'true' : 'false');
+    btn.disabled = !!busy;
+    btn.innerHTML = busy ? '<span class="spin" aria-hidden="true"></span> بيجيب السعر…' : 'أضف';
+  }
+  function submitAdd() {
+    var input = $('addUrl');
+    var url = (input && input.value || '').trim();
+    if (!url) { addMsg('err', 'الصق لينك المنتج الأول.'); return; }
+    if (!/^https?:\/\//i.test(url)) { addMsg('err', 'اللينك لازم يبدأ بـ https:// — افتح صفحة المنتج وانسخ اللينك من فوق.'); return; }
+    clearAddMsg();
+    setAddBusy(true);
+
+    var done = function () { setAddBusy(false); };
+    var timer = null;
+    var ctrl = window.AbortController ? new AbortController() : null;
+    if (ctrl) timer = setTimeout(function () { ctrl.abort(); }, 25000);
+
+    fetch(WORKER + '/?url=' + encodeURIComponent(url), ctrl ? { signal: ctrl.signal } : {})
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (timer) clearTimeout(timer);
+        done();
+        if (!data || data.ok !== true) { addMsg('err', errorCopy(data, url)); return; }
+        acceptProduct(data, url);
+      })
+      .catch(function () {
+        if (timer) clearTimeout(timer);
+        done();
+        addMsg('err', 'مش قادرين نوصل لسيرفر الأسعار. اتأكد من النت وجرّب تاني.');
+      });
+  }
+  function acceptProduct(data, url) {
+    var offers = Array.isArray(data.offers) ? data.offers : [];
+    var item = {
+      id: 'added-' + hashUrl(url),
+      name: (data.title || '').trim() || 'منتج مضاف',
+      title: data.title || '',
+      url: data.url || url,
+      image: null,
+      status: offers.length ? 'ok' : 'error',
+      offers: offers,
+      cheapest: data.cheapest || (offers.length ? offers[0] : null),
+      source: data.source || '',
+      added: true,
+      addedAt: Date.now()
+    };
+    state.added = state.added.filter(function (x) { return x && x.id !== item.id; });
+    state.added.unshift(item);
+    saveAdded(state.added);
+    closeAddForm();
+    var shortName = item.name.length > 58 ? item.name.slice(0, 58) + '…' : item.name;
+    addMsg('ok', 'اتضاف: <b>' + esc(shortName) + '</b> — الكارت في الشبكة تحت.');
+    if (state.view === 'ready') {
+      state.products = state.products.filter(function (p) { return !p.added; }).concat(addedProducts());
+      setQuery('');
+      var card = document.querySelector('[data-id="' + item.id + '"]');
+      if (card) {
+        card.classList.add('card--new');
+        try { card.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) {}
+        setTimeout(function () { card.classList.remove('card--new'); }, 2800);
+      }
+    } else {
+      render();
+    }
+  }
+  function removeAdded(id) {
+    state.added = state.added.filter(function (x) { return x && x.id !== id; });
+    saveAdded(state.added);
+    state.products = state.products.filter(function (p) { return p.id !== id; });
+    render();
+    addMsg('ok', 'المنتج اتشال من القائمة.');
   }
 
   /* ---------- filter + sort ---------- */
@@ -643,7 +865,11 @@ html[data-theme="dark"] .btn{color:#08241d}
     var inner = p.image
       ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async" onerror="window.rasdImgFail(this)">'
       : fallbackThumb(p);
-    return '<div class="thumb">' + inner + badge + '</div>';
+    var del = p.added
+      ? '<button class="card__del" type="button" data-del="' + esc(p.id) + '" aria-label="احذف المنتج" title="احذف المنتج">' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9.5 7V5.5A1.5 1.5 0 0 1 11 4h2a1.5 1.5 0 0 1 1.5 1.5V7"/><path d="M6.5 7l.8 12a1.6 1.6 0 0 0 1.6 1.5h6.2a1.6 1.6 0 0 0 1.6-1.5l.8-12"/><path d="M10 11v6M14 11v6"/></svg></button>'
+      : '';
+    return '<div class="thumb">' + inner + badge + del + '</div>';
   }
 
   function offersHTML(p) {
@@ -691,6 +917,7 @@ html[data-theme="dark"] .btn{color:#08241d}
       return '<article class="card card--dead" style="--i:' + i + '" data-id="' + esc(p.id) + '">' +
         thumbHTML(p) +
         '<div class="card__body">' + head +
+        (p.added ? '<div class="chips"><span class="chip chip--mine"><i aria-hidden="true"></i>مضاف منك</span></div>' : '') +
         '<div class="notice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4.5M12 16h.01"/></svg><span>مقدرناش نجيب سعره دلوقتي. بنحاول تاني مع كل تحديث.</span></div>' +
         lastKnown +
         (p.url ? '<a class="offer__go" style="align-self:flex-start" href="' + esc(p.url) + '" target="_blank" rel="noopener nofollow">افتح صفحة المنتج</a>' : '') +
@@ -698,6 +925,7 @@ html[data-theme="dark"] .btn{color:#08241d}
     }
 
     var chips = [];
+    if (p.added) chips.push('<span class="chip chip--mine"><i aria-hidden="true"></i>مضاف منك</span>');
     if (p.savings > 0) chips.push('<span class="chip chip--save">توفير ' + egp(p.savings) + '</span>');
     if (p.offers.length > 1) chips.push('<span class="chip">' + money(p.offers.length) + ' متاجر</span>');
     if (p.status !== 'ok') chips.push('<span class="chip">آخر جلب فشل</span>');
@@ -734,6 +962,8 @@ html[data-theme="dark"] .btn{color:#08241d}
     meta.hidden = state.view !== 'ready';
     meta.innerHTML = state.view === 'ready' ? metaHTML() : '';
     controls.hidden = state.view !== 'ready';
+    var addBar = $('addBar');
+    if (addBar) addBar.hidden = state.view !== 'ready';
     $('themeBtn').hidden = false;
 
     if (state.view === 'loading') {
@@ -944,6 +1174,16 @@ html[data-theme="dark"] .btn{color:#08241d}
         e.preventDefault(); $('searchInput').focus();
       }
     });
+    var addToggle = $('addToggle');
+    if (addToggle) addToggle.addEventListener('click', openAddForm);
+    var addForm = $('addForm');
+    if (addForm) addForm.addEventListener('submit', function (e) { e.preventDefault(); submitAdd(); });
+    var addCancel = $('addCancel');
+    if (addCancel) addCancel.addEventListener('click', function () { closeAddForm(); clearAddMsg(); });
+    document.addEventListener('click', function (e) {
+      var del = e.target.closest ? e.target.closest('[data-del]') : null;
+      if (del) { e.preventDefault(); removeAdded(del.getAttribute('data-del')); }
+    });
     $('pricesFile').addEventListener('change', onPricesFile);
     $('historyFile').addEventListener('change', onHistoryFile);
     ['dragenter', 'dragover'].forEach(function (t) {
@@ -1049,6 +1289,7 @@ html[data-theme="dark"] .btn{color:#08241d}
 
   function boot() {
     setTheme(readTheme());
+    state.added = loadAdded();
     bindStatic();
     state.view = 'loading';
     render();
