@@ -336,6 +336,29 @@ html[data-theme="dark"] .btn{color:#08241d}
 .addmsg--ok{background:var(--accent-soft); color:var(--accent-ink); border:1px solid var(--accent-line)}
 .addnote{font-size:11.5px; color:var(--muted); font-weight:500; padding:0 2px}
 
+
+.addtabs{display:flex; gap:3px; padding:3px; background:var(--bg-soft); border:1px solid var(--line-2); border-radius:11px; flex:0 0 auto}
+.addtab{padding:6px 13px; border-radius:8px; font-size:12.5px; font-weight:700; color:var(--muted); transition:background-color .2s var(--ease), color .2s var(--ease)}
+.addtab:hover{color:var(--ink-2)}
+.addtab.is-on{background:var(--card); color:var(--ink); box-shadow:0 1px 2px rgba(21,18,14,.08)}
+.addmode{display:flex; flex-wrap:wrap; align-items:center; gap:8px; flex:1 1 240px; min-width:0}
+.addform{max-width:100%}
+.addresults{flex-basis:100%; min-width:0; border-top:1px dashed var(--line); padding-top:11px; margin-top:2px}
+.addresults__head{font-size:11.5px; color:var(--muted); font-weight:700; margin-bottom:7px; display:flex; flex-wrap:wrap; align-items:center; gap:6px; min-width:0; line-height:1.5}
+.addresults__list{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:6px; max-height:258px; overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain; min-width:0}
+.addresult{position:relative; width:100%; min-width:0; display:flex; flex-direction:column; align-items:stretch; gap:5px; padding-block:10px; padding-inline:12px 34px; border-radius:11px; border:1px solid var(--line-2); background:var(--bg); text-align:start; transition:border-color .18s var(--ease), background-color .18s var(--ease), transform .18s var(--ease)}
+.addresult:hover{border-color:var(--accent-line); background:var(--accent-soft); transform:translateX(-2px)}
+.addresult__name{font-size:13px; font-weight:600; color:var(--ink); line-height:1.5; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; unicode-bidi:plaintext}
+.addresult__meta{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.addresult__price{font-size:12.5px; font-weight:800; color:var(--ink); font-variant-numeric:tabular-nums; white-space:nowrap}
+.addresult__price small{font-size:10px; font-weight:600; color:var(--muted)}
+.addresult__src{font-size:10.5px; font-weight:700; color:var(--muted); background:var(--card); border:1px solid var(--line); padding:2px 8px; border-radius:999px; white-space:nowrap}
+.addresult__chev{position:absolute; inset-inline-end:11px; top:50%; transform:translateY(-50%); width:13px; height:13px; color:var(--muted)}
+.addresult[aria-busy="true"]{opacity:.65; pointer-events:none}
+.addresult[aria-busy="true"] .addresult__chev{animation:spin .8s linear infinite}
+.linkbtn{background:none; border:0; padding:0; font:inherit; font-weight:800; color:inherit; text-decoration:underline; text-underline-offset:3px; cursor:pointer}
+@media (max-width:559px){ .addtabs{flex-basis:100%; justify-content:center} .addmode{flex:1 1 100%} }
+
 /* added products */
 .chip--mine{background:var(--bg-soft); color:var(--ink-2); border-color:var(--line); gap:5px}
 .chip--mine i{width:5px; height:5px; border-radius:50%; background:var(--accent); display:inline-block}
@@ -420,15 +443,35 @@ html[data-theme="dark"] .btn{color:#08241d}
       <span>ضيف منتج</span>
     </button>
     <form class="addform" id="addForm" hidden novalidate>
-      <div class="addform__field">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
-        <input id="addUrl" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="الصق لينك منتج من سعرلي أو راية شوب أو البدر">
+      <div class="addtabs" role="tablist" aria-label="طريقة الإضافة">
+        <button type="button" class="addtab is-on" data-tab="search" role="tab" aria-selected="true">بحث بالاسم</button>
+        <button type="button" class="addtab" data-tab="link" role="tab" aria-selected="false">عندي لينك</button>
       </div>
-      <div class="addform__actions">
-        <button class="btn" id="addSubmit" type="submit">أضف</button>
-        <button class="btn btn--ghost" id="addCancel" type="button">إلغاء</button>
+
+      <div class="addmode" id="modeSearch">
+        <div class="addform__field">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.4-3.4"/></svg>
+          <input id="searchQ" type="search" autocomplete="off" spellcheck="false" placeholder="اكتب اسم المنتج، مثلاً ايفون ١٧ برو ماكس" aria-label="بحث في كتالوج المنتجات">
+        </div>
+        <div class="addform__actions">
+          <button class="btn" id="addSearchBtn" type="button">بحث</button>
+          <button class="btn btn--ghost addbtn-cancel" type="button">إلغاء</button>
+        </div>
       </div>
-      <div class="addnote" style="flex-basis:100%">بنجيب الأسعار من سعرلي وراية شوب والبدر جروب. اللينك بيتبعت لسيرفر رصد وبس، ومفيش حاجة بتتحفظ عليه.</div>
+
+      <div class="addmode" id="modeLink" hidden>
+        <div class="addform__field">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+          <input id="addUrl" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="الصق لينك منتج من سعرلي أو راية شوب أو البدر" aria-label="لينك المنتج">
+        </div>
+        <div class="addform__actions">
+          <button class="btn" id="addSubmit" type="submit">أضف</button>
+          <button class="btn btn--ghost addbtn-cancel" type="button">إلغاء</button>
+        </div>
+      </div>
+
+      <div class="addresults" id="addResults" hidden></div>
+      <div class="addnote" style="flex-basis:100%">بنجيب الأسعار من كتالوج سعرلي ومن متاجر راية شوب والبدر جروب. اللي بتكتبه أو بتضيفه بيتحفظ في متصفحك وبس.</div>
     </form>
     <div class="addmsg" id="addMsg" hidden></div>
   </div>
@@ -475,7 +518,8 @@ html[data-theme="dark"] .btn{color:#08241d}
     storeCount: 0,
     fileName: '',
     error: '',
-    added: []
+    added: [],
+    addTab: 'search'
   };
 
   /* ---------- tiny helpers ---------- */
@@ -715,53 +759,141 @@ html[data-theme="dark"] .btn{color:#08241d}
     var box = $('addMsg');
     if (box) { box.hidden = true; box.innerHTML = ''; }
   }
+  function setAddTab(tab) {
+    state.addTab = tab;
+    var tabs = document.querySelectorAll('.addtab');
+    for (var i = 0; i < tabs.length; i++) {
+      var on = tabs[i].getAttribute('data-tab') === tab;
+      tabs[i].classList.toggle('is-on', on);
+      tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
+    }
+    $('modeSearch').hidden = tab !== 'search';
+    $('modeLink').hidden = tab !== 'link';
+    clearAddMsg();
+    clearResults();
+    var input = tab === 'search' ? $('searchQ') : $('addUrl');
+    if (input) input.focus();
+  }
   function openAddForm() {
     $('addToggle').hidden = true;
     $('addForm').hidden = false;
-    clearAddMsg();
-    var input = $('addUrl');
-    if (input) { input.focus(); }
+    setAddTab('search');
   }
   function closeAddForm() {
     $('addForm').hidden = true;
     $('addToggle').hidden = false;
-    var input = $('addUrl');
-    if (input) input.value = '';
+    var q = $('searchQ'); if (q) q.value = '';
+    var u = $('addUrl'); if (u) u.value = '';
+    clearResults();
+  }
+  function clearResults() {
+    var box = $('addResults');
+    if (box) { box.hidden = true; box.innerHTML = ''; }
+  }
+  function setSearchBusy(busy) {
+    var b = $('addSearchBtn');
+    if (!b) return;
+    b.disabled = !!busy;
+    b.innerHTML = busy ? '<span class="spin" aria-hidden="true"></span> بيدوّر…' : 'بحث';
   }
   function setAddBusy(busy) {
-    var btn = $('addSubmit');
-    if (!btn) return;
-    btn.setAttribute('aria-busy', busy ? 'true' : 'false');
-    btn.disabled = !!busy;
-    btn.innerHTML = busy ? '<span class="spin" aria-hidden="true"></span> بيجيب السعر…' : 'أضف';
+    var b = $('addSubmit');
+    if (!b) return;
+    b.disabled = !!busy;
+    b.innerHTML = busy ? '<span class="spin" aria-hidden="true"></span> بيجيب السعر…' : 'أضف';
   }
+
+  function submitSearch() {
+    var q = ($('searchQ') && $('searchQ').value || '').trim();
+    if (q.length < 2) { addMsg('err', 'اكتب كلمتين على الأقل، مثلاً «ايفون ١٧ برو ماكس».'); return; }
+    clearAddMsg(); clearResults(); setSearchBusy(true);
+    fetch(WORKER + '/search?q=' + encodeURIComponent(q))
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        setSearchBusy(false);
+        if (!data || data.ok !== true) { searchFailed(data); return; }
+        var list = Array.isArray(data.results) ? data.results : [];
+        if (!list.length) { emptyResults(q, data.catalog_size); return; }
+        renderResults(list, data.catalog_size);
+      })
+      .catch(function () {
+        setSearchBusy(false);
+        addMsg('err', 'مش قادرين نوصل لسيرفر البحث. اتأكد من النت وجرّب تاني، أو الصق لينك المنتج من تاب «عندي لينك».');
+      });
+  }
+
+  function searchFailed(data) {
+    var code = (data && data.error) || '';
+    if (code === 'short-query') { addMsg('err', 'اكتب كلمتين على الأقل للبحث.'); return; }
+    if (code === 'missing-url') {
+      addMsg('err', 'البحث بالاسم مش متاح على السيرفر دلوقتي. تقدر تضيف المنتج بلينكه من تاب «عندي لينك». <button type="button" class="linkbtn" data-tab="link">افتح تاب اللينك</button>');
+      return;
+    }
+    addMsg('err', 'البحث مش شغال دلوقتي' + (data && data.message ? ' (' + esc(data.message) + ')' : '') + '. جرّب تاني، أو الصق لينك المنتج من تاب «عندي لينك».');
+  }
+
+  function emptyResults(q, size) {
+    addMsg('err', 'مفيش منتج بالاسم ده في الكتالوج' + (size ? ' (' + money(size) + ' منتج)' : '') + '. جرّب اسم أقصر أو بالإنجليزي، أو الصق لينك المنتج من المتجر. <button type="button" class="linkbtn" data-tab="link">عندي لينك</button>');
+  }
+
+  function renderResults(list, size) {
+    var box = $('addResults');
+    if (!box) return;
+    var rows = list.slice(0, 12).map(function (r) {
+      var name = (r.name || 'منتج').toString();
+      var pv = toNum(r.price);
+      var src = (r.source || '').toString().replace(/^www\./, '');
+      return '<li><button type="button" class="addresult" data-url="' + esc(r.url || '') + '" data-name="' + esc(name) + '">' +
+        '<span class="addresult__name">' + esc(name) + '</span>' +
+        '<span class="addresult__meta">' +
+          (pv != null && pv > 0 ? '<span class="addresult__price">' + money(pv) + ' <small>ج.م</small></span>' : '') +
+          (src ? '<span class="addresult__src">' + esc(src) + '</span>' : '') +
+        '</span>' +
+        '<svg class="addresult__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>' +
+        '</button></li>';
+    }).join('');
+    box.innerHTML = '<div class="addresults__head">' + money(list.length) + ' نتيجة' +
+      (size ? ' · الكتالوج فيه ' + money(size) + ' منتج' : '') + ' — دوس على واحدة نجيب سعرها</div>' +
+      '<ul class="addresults__list">' + rows + '</ul>';
+    box.hidden = false;
+  }
+
+  function loadProductByUrl(url) {
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 25000) : null;
+    return fetch(WORKER + '/?url=' + encodeURIComponent(url), ctrl ? { signal: ctrl.signal } : {})
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (timer) clearTimeout(timer);
+        if (!data || data.ok !== true) { addMsg('err', errorCopy(data, url)); return false; }
+        acceptProduct(data, url);
+        return true;
+      })
+      .catch(function () {
+        if (timer) clearTimeout(timer);
+        addMsg('err', 'مش قادرين نوصل لسيرفر الأسعار. اتأكد من النت وجرّب تاني.');
+        return false;
+      });
+  }
+
   function submitAdd() {
-    var input = $('addUrl');
-    var url = (input && input.value || '').trim();
+    var url = ($('addUrl') && $('addUrl').value || '').trim();
     if (!url) { addMsg('err', 'الصق لينك المنتج الأول.'); return; }
     if (!/^https?:\/\//i.test(url)) { addMsg('err', 'اللينك لازم يبدأ بـ https:// — افتح صفحة المنتج وانسخ اللينك من فوق.'); return; }
     clearAddMsg();
     setAddBusy(true);
-
-    var done = function () { setAddBusy(false); };
-    var timer = null;
-    var ctrl = window.AbortController ? new AbortController() : null;
-    if (ctrl) timer = setTimeout(function () { ctrl.abort(); }, 25000);
-
-    fetch(WORKER + '/?url=' + encodeURIComponent(url), ctrl ? { signal: ctrl.signal } : {})
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        if (timer) clearTimeout(timer);
-        done();
-        if (!data || data.ok !== true) { addMsg('err', errorCopy(data, url)); return; }
-        acceptProduct(data, url);
-      })
-      .catch(function () {
-        if (timer) clearTimeout(timer);
-        done();
-        addMsg('err', 'مش قادرين نوصل لسيرفر الأسعار. اتأكد من النت وجرّب تاني.');
-      });
+    loadProductByUrl(url).then(function () { setAddBusy(false); });
   }
+
+  function addResult(url, btn) {
+    if (!url) return;
+    clearAddMsg();
+    if (btn) btn.setAttribute('aria-busy', 'true');
+    loadProductByUrl(url).then(function () {
+      if (btn) btn.setAttribute('aria-busy', 'false');
+    });
+  }
+
   function acceptProduct(data, url) {
     var offers = Array.isArray(data.offers) ? data.offers : [];
     var item = {
@@ -1177,11 +1309,25 @@ html[data-theme="dark"] .btn{color:#08241d}
     var addToggle = $('addToggle');
     if (addToggle) addToggle.addEventListener('click', openAddForm);
     var addForm = $('addForm');
-    if (addForm) addForm.addEventListener('submit', function (e) { e.preventDefault(); submitAdd(); });
-    var addCancel = $('addCancel');
-    if (addCancel) addCancel.addEventListener('click', function () { closeAddForm(); clearAddMsg(); });
+    if (addForm) addForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (state.addTab === 'link') submitAdd(); else submitSearch();
+    });
+    var searchBtn = $('addSearchBtn');
+    if (searchBtn) searchBtn.addEventListener('click', submitSearch);
+    var searchQ = $('searchQ');
+    if (searchQ) searchQ.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); submitSearch(); }
+    });
     document.addEventListener('click', function (e) {
-      var del = e.target.closest ? e.target.closest('[data-del]') : null;
+      if (!e.target.closest) return;
+      var tabBtn = e.target.closest('[data-tab]');
+      if (tabBtn) { setAddTab(tabBtn.getAttribute('data-tab')); return; }
+      var cancel = e.target.closest('.addbtn-cancel');
+      if (cancel) { closeAddForm(); clearAddMsg(); return; }
+      var res = e.target.closest('.addresult');
+      if (res) { addResult(res.getAttribute('data-url'), res); return; }
+      var del = e.target.closest('[data-del]');
       if (del) { e.preventDefault(); removeAdded(del.getAttribute('data-del')); }
     });
     $('pricesFile').addEventListener('change', onPricesFile);
