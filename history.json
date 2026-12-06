@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-12-06",
+    "ts": "2026-12-06T20:04:09.122Z",
+    "id": "iphone-17-pro-max-256-deep-blue",
+    "name": "آيفون 17 برو ماكس 256 جيجا — أزرق غامق",
+    "cheapest_store": "B.TECH",
+    "cheapest_price": 99160,
+    "currency": "EGP",
+    "offers": "B.TECH:99160|راية شوب:103333"
+  },
+  {
+    "date": "2026-12-06",
+    "ts": "2026-12-06T20:04:09.122Z",
+    "id": "galaxy-s25-ultra-512-titanium-grey",
+    "name": "سامسونج جالاكسي S25 ألترا 512 جيجا — رمادي تيتانيوم",
+    "cheapest_store": "نون",
+    "cheapest_price": 70499,
+    "currency": "EGP",
+    "offers": "نون:70499|أمازون:71950|راية شوب:73999"
+  },
+  {
+    "date": "2026-12-06",
+    "ts": "2026-12-06T20:04:09.122Z",
+    "id": "galaxy-a17-lte-8-256",
+    "name": "سامسونج جالاكسي A17 LTE — 8 جيجا رام / 256 جيجا",
+    "cheapest_store": "أمازون",
+    "cheapest_price": 16687.42,
+    "currency": "EGP",
+    "offers": "أمازون:16687.42|نون:18413"
+  },
+  {
+    "date": "2026-12-06",
+    "ts": "2026-12-06T20:04:09.122Z",
+    "id": "airpods-4-anc",
+    "name": "آبل إيربودز 4 بعزل الضوضاء (ANC)",
+    "cheapest_store": "Technology Valley",
+    "cheapest_price": 9500,
+    "currency": "EGP",
+    "offers": "Technology Valley:9500|B.TECH:10422"
+  },
+  {
+    "date": "2026-12-06",
+    "ts": "2026-12-06T20:04:09.122Z",
+    "id": "lenovo-ideapad-slim-3-15irh10-i5-16-512",
+    "name": "لينوفو IdeaPad Slim 3 15IRH10 — i5-13420H / 16 جيجا / 512 SSD",
+    "cheapest_store": "Quality Egypt",
+    "cheapest_price": 29824.56,
+    "currency": "EGP",
+    "offers": "Quality Egypt:29824.56|Compumarts:40444|نون:42355|Technology Valley:42999"
+  },
+  {
+    "date": "2026-12-06",
+    "ts": "2026-12-06T20:04:09.122Z",
+    "id": "amd-ryzen-5-5500",
+    "name": "معالج AMD Ryzen 5 5500 — 6 أنوية AM4",
+    "cheapest_store": "البدر جروب",
+    "cheapest_price": 4950,
+    "currency": "EGP",
+    "offers": "البدر جروب:4950"
+  }
+]

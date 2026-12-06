@@ -1,0 +1,227 @@
+{
+  "updated_at": "2026-12-06T20:04:09.122Z",
+  "source": "multi",
+  "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
+  "products": [
+    {
+      "id": "iphone-17-pro-max-256-deep-blue",
+      "name": "آيفون 17 برو ماكس 256 جيجا — أزرق غامق",
+      "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
+      "image": "https://prod-fastly.rayashop.com/media/catalog/product/cache/4e49ac3a70c0b98a165f3fa6633ffee1/r/r/rrmsnidmijpbos0lnjsf_yzrj95mcudjdq4cb.jpg",
+      "status": "ok",
+      "title": "Apple iPhone 17 Pro Max Single SIM & eSIM, 256GB, 12GB RAM, 5G - Deep Blue",
+      "offers": [
+        {
+          "store": "B.TECH",
+          "price": 99160,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://btech.com/en/p/apple-iphone-17-pro-max-256gb-12gb-ram-5g-deep-blue",
+          "source": "sa3arly.com"
+        },
+        {
+          "store": "راية شوب",
+          "price": 103333,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
+          "source": "sa3arly.com"
+        }
+      ],
+      "cheapest": {
+        "store": "B.TECH",
+        "price": 99160,
+        "currency": "EGP",
+        "in_stock": true,
+        "url": "https://btech.com/en/p/apple-iphone-17-pro-max-256gb-12gb-ram-5g-deep-blue",
+        "source": "sa3arly.com"
+      }
+    },
+    {
+      "id": "galaxy-s25-ultra-512-titanium-grey",
+      "name": "سامسونج جالاكسي S25 ألترا 512 جيجا — رمادي تيتانيوم",
+      "url": "https://www.rayashop.com/en/samsung-galaxy-s25-ultra-single-sim-512gb-12gb-ram-5g-titanium-grey-galaxys25ultra-512-12gb-5g-titaniumgrey-tbarak-2",
+      "image": "https://prod-fastly.rayashop.com/media/catalog/product/cache/4e49ac3a70c0b98a165f3fa6633ffee1/n/h/nhaeodgj6hgozh02py77_3djcefdpv9oer76f.jpg",
+      "status": "ok",
+      "title": "SAMSUNG Galaxy S25 Ultra Single SIM & eSIM, 512GB, 12GB RAM, 5G - Titanium Grey",
+      "offers": [
+        {
+          "store": "نون",
+          "price": 70499,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/",
+          "source": "ts3era.com"
+        },
+        {
+          "store": "أمازون",
+          "price": 71950,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/",
+          "source": "ts3era.com"
+        },
+        {
+          "store": "راية شوب",
+          "price": 73999,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://www.rayashop.com/en/samsung-galaxy-s25-ultra-single-sim-512gb-12gb-ram-5g-titanium-grey-galaxys25ultra-512-12gb-5g-titaniumgrey-tbarak-2",
+          "source": "rayashop.com"
+        }
+      ],
+      "cheapest": {
+        "store": "نون",
+        "price": 70499,
+        "currency": "EGP",
+        "in_stock": true,
+        "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/",
+        "source": "ts3era.com"
+      }
+    },
+    {
+      "id": "galaxy-a17-lte-8-256",
+      "name": "سامسونج جالاكسي A17 LTE — 8 جيجا رام / 256 جيجا",
+      "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
+      "image": "https://ts3era.b-cdn.net/wp-content/uploads/2026/10/samsunggalaxya17lteandroidsmartphone256gbstorage8gbramblack6x.jpg",
+      "status": "ok",
+      "title": "Samsung Galaxy A17 LTE 8/256GB سامسونج جالاكسي A17 سعر ومواصفات في مصر",
+      "offers": [
+        {
+          "store": "أمازون",
+          "price": 16687.42,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
+          "source": "ts3era.com"
+        },
+        {
+          "store": "نون",
+          "price": 18413,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
+          "source": "ts3era.com"
+        }
+      ],
+      "cheapest": {
+        "store": "أمازون",
+        "price": 16687.42,
+        "currency": "EGP",
+        "in_stock": true,
+        "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
+        "source": "ts3era.com"
+      }
+    },
+    {
+      "id": "airpods-4-anc",
+      "name": "آبل إيربودز 4 بعزل الضوضاء (ANC)",
+      "url": "https://sa3arly.com/products/apple-airpods-4-var-8062ef91cb31ca",
+      "image": "https://sa3arly.com/og-image.png",
+      "status": "ok",
+      "title": "Apple AirPods 4 Active Noise Cancellation",
+      "offers": [
+        {
+          "store": "Technology Valley",
+          "price": 9500,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://tv-it.com/products/apple-airpods-4-with-active-noise-cancellation-white-mxp93zea",
+          "source": "sa3arly.com"
+        },
+        {
+          "store": "B.TECH",
+          "price": 10422,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://btech.com/en/p/apple-airpods-4-with-active-noise-cancellation-white",
+          "source": "sa3arly.com"
+        }
+      ],
+      "cheapest": {
+        "store": "Technology Valley",
+        "price": 9500,
+        "currency": "EGP",
+        "in_stock": true,
+        "url": "https://tv-it.com/products/apple-airpods-4-with-active-noise-cancellation-white-mxp93zea",
+        "source": "sa3arly.com"
+      }
+    },
+    {
+      "id": "lenovo-ideapad-slim-3-15irh10-i5-16-512",
+      "name": "لينوفو IdeaPad Slim 3 15IRH10 — i5-13420H / 16 جيجا / 512 SSD",
+      "url": "https://sa3arly.com/products/lenovo-ideapad-slim-3-15irh10-var-dc24219174a0f6",
+      "image": "https://sa3arly.com/og-image.png",
+      "status": "ok",
+      "title": "Lenovo IdeaPad Slim 3 15IRH10 16GB RAM / 512GB SSD / Cosmic Blue / 83K100QRED",
+      "offers": [
+        {
+          "store": "Quality Egypt",
+          "price": 29824.56,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://www.qualityeg.com/shop/83k100qped-lenovo-ideapad-slim-3-15irh10-laptop-intel-ci5-13420h-16gb-ram-512gb-ssd-intel-uhd-graphics-15-3-inch-wuxga-blue-bag-mouse-dos-2-years-4604",
+          "source": "sa3arly.com"
+        },
+        {
+          "store": "Compumarts",
+          "price": 40444,
+          "currency": "EGP",
+          "in_stock": false,
+          "url": "https://www.compumarts.com/products/lenovo-ideapad-slim-3-15irh10-i7-13620h-16gb-512gb-wuxga-cosmic-blue-egypt?variant=46630544081045",
+          "source": "sa3arly.com"
+        },
+        {
+          "store": "نون",
+          "price": 42355,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://ts3era.com/product/lenovo-ideapad-slim-3-15irh10-16-512gb/",
+          "source": "ts3era.com"
+        },
+        {
+          "store": "Technology Valley",
+          "price": 42999,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://tv-it.com/products/lenovo-ideapad-slim-3-15irh10-laptop-83k100qred",
+          "source": "sa3arly.com"
+        }
+      ],
+      "cheapest": {
+        "store": "Quality Egypt",
+        "price": 29824.56,
+        "currency": "EGP",
+        "in_stock": true,
+        "url": "https://www.qualityeg.com/shop/83k100qped-lenovo-ideapad-slim-3-15irh10-laptop-intel-ci5-13420h-16gb-ram-512gb-ssd-intel-uhd-graphics-15-3-inch-wuxga-blue-bag-mouse-dos-2-years-4604",
+        "source": "sa3arly.com"
+      }
+    },
+    {
+      "id": "amd-ryzen-5-5500",
+      "name": "معالج AMD Ryzen 5 5500 — 6 أنوية AM4",
+      "url": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5500-ryzen-5-5000-series-6-core-socket-am4-65w-desktop-processor",
+      "image": "https://elbadrgroupeg.store/image/cache/catalog/amd/CWy7ayJ2fmzdba7FVhL5FAGSJcebrq3FcwTdrbJ-1280x960.jpg",
+      "status": "ok",
+      "title": "AMD Ryzen 5 5500 - Ryzen 5 5000 Series 6-Core Socket AM4 65W Desktop Processor",
+      "offers": [
+        {
+          "store": "البدر جروب",
+          "price": 4950,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://elbadrgroupeg.store/amd-ryzen-5-5500-ryzen-5-5000-series-6-core-socket-am4-65w-desktop-processor",
+          "source": "elbadrgroupeg.store"
+        }
+      ],
+      "cheapest": {
+        "store": "البدر جروب",
+        "price": 4950,
+        "currency": "EGP",
+        "in_stock": true,
+        "url": "https://elbadrgroupeg.store/amd-ryzen-5-5500-ryzen-5-5000-series-6-core-socket-am4-65w-desktop-processor",
+        "source": "elbadrgroupeg.store"
+      }
+    }
+  ]
+}
