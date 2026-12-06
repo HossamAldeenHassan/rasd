@@ -1,7 +1,86 @@
 [
   {
-    "id": "iphone-18-pro-max-black-256gb",
-    "name": "iPhone 18 Pro Max 256GB Black",
-    "url": "https://ts3era.com/product/iphone-18-pro-max-black-256gb/"
+    "id": "iphone-17-pro-max-256-deep-blue",
+    "name": "آيفون 17 برو ماكس 256 جيجا — أزرق غامق",
+    "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
+    "image": null,
+    "sources": [
+      {
+        "source": "rayashop.com",
+        "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a"
+      },
+      {
+        "source": "sa3arly.com",
+        "url": "https://sa3arly.com/products/apple-iphone-17-pro-max-var-2284d7bfda60c0"
+      }
+    ]
+  },
+  {
+    "id": "galaxy-s25-ultra-512-titanium-grey",
+    "name": "سامسونج جالاكسي S25 ألترا 512 جيجا — رمادي تيتانيوم",
+    "url": "https://www.rayashop.com/en/samsung-galaxy-s25-ultra-single-sim-512gb-12gb-ram-5g-titanium-grey-galaxys25ultra-512-12gb-5g-titaniumgrey-tbarak-2",
+    "image": null,
+    "sources": [
+      {
+        "source": "rayashop.com",
+        "url": "https://www.rayashop.com/en/samsung-galaxy-s25-ultra-single-sim-512gb-12gb-ram-5g-titanium-grey-galaxys25ultra-512-12gb-5g-titaniumgrey-tbarak-2"
+      },
+      {
+        "source": "ts3era.com",
+        "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/"
+      }
+    ]
+  },
+  {
+    "id": "galaxy-a17-lte-8-256",
+    "name": "سامسونج جالاكسي A17 LTE — 8 جيجا رام / 256 جيجا",
+    "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
+    "image": null,
+    "sources": [
+      {
+        "source": "ts3era.com",
+        "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/"
+      }
+    ]
+  },
+  {
+    "id": "airpods-4-anc",
+    "name": "آبل إيربودز 4 بعزل الضوضاء (ANC)",
+    "url": "https://sa3arly.com/products/apple-airpods-4-var-8062ef91cb31ca",
+    "image": null,
+    "sources": [
+      {
+        "source": "sa3arly.com",
+        "url": "https://sa3arly.com/products/apple-airpods-4-var-8062ef91cb31ca"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-ideapad-slim-3-15irh10-i5-16-512",
+    "name": "لينوفو IdeaPad Slim 3 15IRH10 — i5-13420H / 16 جيجا / 512 SSD",
+    "url": "https://sa3arly.com/products/lenovo-ideapad-slim-3-15irh10-var-dc24219174a0f6",
+    "image": null,
+    "sources": [
+      {
+        "source": "sa3arly.com",
+        "url": "https://sa3arly.com/products/lenovo-ideapad-slim-3-15irh10-var-dc24219174a0f6"
+      },
+      {
+        "source": "ts3era.com",
+        "url": "https://ts3era.com/product/lenovo-ideapad-slim-3-15irh10-16-512gb/"
+      }
+    ]
+  },
+  {
+    "id": "amd-ryzen-5-5500",
+    "name": "معالج AMD Ryzen 5 5500 — 6 أنوية AM4",
+    "url": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5500-ryzen-5-5000-series-6-core-socket-am4-65w-desktop-processor",
+    "image": null,
+    "sources": [
+      {
+        "source": "elbadrgroupeg.store",
+        "url": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5500-ryzen-5-5000-series-6-core-socket-am4-65w-desktop-processor"
+      }
+    ]
   }
 ]

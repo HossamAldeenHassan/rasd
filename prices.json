@@ -1,38 +1,18 @@
 {
-  "updated_at": "2026-12-06T19:26:29.776Z",
-  "source": "ts3era.com",
-  "note": "السعر الأرخص لكل منتج مع أسعار كل متجر. لو status مش ok يبقى القراءة فشلت.",
+  "updated_at": "2026-12-06T18:24:15.118Z",
+  "source": "amazon.eg",
+  "note": "لو السعر null يبقى القراءة فشلت. راجع الحالة.",
   "products": [
     {
-      "id": "iphone-18-pro-max-black-256gb",
-      "name": "iPhone 18 Pro Max 256GB Black",
-      "url": "https://ts3era.com/product/iphone-18-pro-max-black-256gb/",
-      "checked_at": "2026-12-06T19:26:29.224Z",
+      "id": "B0HJ9SHXBS",
+      "name": "iPhone 18 Pro Max 256GB Burgundy",
+      "url": "https://www.amazon.eg/-/en/dp/B0HJ9SHXBS",
+      "title": "iPhone 18 Pro Max 256GB Burgundy",
+      "price": 115800,
+      "currency": "EGP",
       "status": "ok",
-      "title": "iPhone 18 Pro Max Black 256GB آيفون 18 برو ماكس سعر ومواصفات في مصر",
-      "offers": [
-        {
-          "store": "نون",
-          "price": 113999,
-          "currency": "EGP",
-          "in_stock": true,
-          "url": "https://ts3era.com/product/iphone-18-pro-max-black-256gb/"
-        },
-        {
-          "store": "أمازون",
-          "price": 124444,
-          "currency": "EGP",
-          "in_stock": true,
-          "url": "https://ts3era.com/product/iphone-18-pro-max-black-256gb/"
-        }
-      ],
-      "cheapest": {
-        "store": "نون",
-        "price": 113999,
-        "currency": "EGP",
-        "in_stock": true,
-        "url": "https://ts3era.com/product/iphone-18-pro-max-black-256gb/"
-      }
+      "note": "",
+      "checked_at": "2026-12-06T18:24:15.118Z"
     }
   ]
 }
