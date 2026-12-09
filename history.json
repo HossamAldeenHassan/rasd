@@ -58,5 +58,25 @@
     "cheapest_price": 4950,
     "currency": "EGP",
     "offers": "البدر جروب:4950"
+  },
+  {
+    "date": "2026-12-09",
+    "ts": "2026-12-09T03:04:31.326Z",
+    "id": "iphone-17-pro-max-256-deep-blue",
+    "name": "آيفون 17 برو ماكس 256 جيجا — أزرق غامق",
+    "cheapest_store": "راية شوب",
+    "cheapest_price": 99999,
+    "currency": "EGP",
+    "offers": "راية شوب:99999"
+  },
+  {
+    "date": "2026-12-09",
+    "ts": "2026-12-09T03:04:31.326Z",
+    "id": "lenovo-ideapad-slim-3-15irh10-i5-16-512",
+    "name": "لينوفو IdeaPad Slim 3 15IRH10 — i5-13420H / 16 جيجا / 512 SSD",
+    "cheapest_store": "نون",
+    "cheapest_price": 42355,
+    "currency": "EGP",
+    "offers": "نون:42355"
   }
 ]

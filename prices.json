@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:29:01.515Z",
+  "updated_at": "2026-12-09T03:04:31.326Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -9,32 +9,25 @@
       "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
       "image": "https://prod-fastly.rayashop.com/media/catalog/product/cache/4e49ac3a70c0b98a165f3fa6633ffee1/r/r/rrmsnidmijpbos0lnjsf_yzrj95mcudjdq4cb.jpg",
       "status": "ok",
+      "note": "sa3arly.com: HTTP 503",
       "title": "Apple iPhone 17 Pro Max Single SIM & eSIM, 256GB, 12GB RAM, 5G - Deep Blue",
       "offers": [
         {
-          "store": "B.TECH",
-          "price": 99160,
-          "currency": "EGP",
-          "in_stock": true,
-          "url": "https://btech.com/en/p/apple-iphone-17-pro-max-256gb-12gb-ram-5g-deep-blue",
-          "source": "sa3arly.com"
-        },
-        {
           "store": "راية شوب",
-          "price": 103333,
+          "price": 99999,
           "currency": "EGP",
-          "in_stock": true,
+          "in_stock": false,
           "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
-          "source": "sa3arly.com"
+          "source": "rayashop.com"
         }
       ],
       "cheapest": {
-        "store": "B.TECH",
-        "price": 99160,
+        "store": "راية شوب",
+        "price": 99999,
         "currency": "EGP",
-        "in_stock": true,
-        "url": "https://btech.com/en/p/apple-iphone-17-pro-max-256gb-12gb-ram-5g-deep-blue",
-        "source": "sa3arly.com"
+        "in_stock": false,
+        "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
+        "source": "rayashop.com"
       }
     },
     {
@@ -117,60 +110,22 @@
       "id": "airpods-4-anc",
       "name": "آبل إيربودز 4 بعزل الضوضاء (ANC)",
       "url": "https://sa3arly.com/products/apple-airpods-4-var-8062ef91cb31ca",
-      "image": "https://sa3arly.com/og-image.png",
-      "status": "ok",
-      "title": "Apple AirPods 4 Active Noise Cancellation",
-      "offers": [
-        {
-          "store": "Technology Valley",
-          "price": 9500,
-          "currency": "EGP",
-          "in_stock": true,
-          "url": "https://tv-it.com/products/apple-airpods-4-with-active-noise-cancellation-white-mxp93zea",
-          "source": "sa3arly.com"
-        },
-        {
-          "store": "B.TECH",
-          "price": 10422,
-          "currency": "EGP",
-          "in_stock": true,
-          "url": "https://btech.com/en/p/apple-airpods-4-with-active-noise-cancellation-white",
-          "source": "sa3arly.com"
-        }
-      ],
-      "cheapest": {
-        "store": "Technology Valley",
-        "price": 9500,
-        "currency": "EGP",
-        "in_stock": true,
-        "url": "https://tv-it.com/products/apple-airpods-4-with-active-noise-cancellation-white-mxp93zea",
-        "source": "sa3arly.com"
-      }
+      "image": null,
+      "status": "error",
+      "note": "sa3arly.com: HTTP 503",
+      "title": "آبل إيربودز 4 بعزل الضوضاء (ANC)",
+      "offers": [],
+      "cheapest": null
     },
     {
       "id": "lenovo-ideapad-slim-3-15irh10-i5-16-512",
       "name": "لينوفو IdeaPad Slim 3 15IRH10 — i5-13420H / 16 جيجا / 512 SSD",
       "url": "https://sa3arly.com/products/lenovo-ideapad-slim-3-15irh10-var-dc24219174a0f6",
-      "image": "https://sa3arly.com/og-image.png",
+      "image": "https://ts3era.b-cdn.net/wp-content/uploads/2026/11/lenovoideapadslim315irh10corei7-13620h16gbram512gbssdintel.jpg",
       "status": "ok",
-      "title": "Lenovo IdeaPad Slim 3 15IRH10 16GB RAM / 512GB SSD / Cosmic Blue / 83K100QRED",
+      "note": "sa3arly.com: HTTP 503",
+      "title": "Lenovo Ideapad Slim 3 15IRH10 16/512GB لينوفو 3 سعر ومواصفات في مصر",
       "offers": [
-        {
-          "store": "Quality Egypt",
-          "price": 29824.56,
-          "currency": "EGP",
-          "in_stock": true,
-          "url": "https://www.qualityeg.com/shop/83k100qped-lenovo-ideapad-slim-3-15irh10-laptop-intel-ci5-13420h-16gb-ram-512gb-ssd-intel-uhd-graphics-15-3-inch-wuxga-blue-bag-mouse-dos-2-years-4604",
-          "source": "sa3arly.com"
-        },
-        {
-          "store": "Compumarts",
-          "price": 40444,
-          "currency": "EGP",
-          "in_stock": false,
-          "url": "https://www.compumarts.com/products/lenovo-ideapad-slim-3-15irh10-i7-13620h-16gb-512gb-wuxga-cosmic-blue-egypt?variant=46630544081045",
-          "source": "sa3arly.com"
-        },
         {
           "store": "نون",
           "price": 42355,
@@ -178,23 +133,15 @@
           "in_stock": true,
           "url": "https://ts3era.com/product/lenovo-ideapad-slim-3-15irh10-16-512gb/",
           "source": "ts3era.com"
-        },
-        {
-          "store": "Technology Valley",
-          "price": 42999,
-          "currency": "EGP",
-          "in_stock": true,
-          "url": "https://tv-it.com/products/lenovo-ideapad-slim-3-15irh10-laptop-83k100qred",
-          "source": "sa3arly.com"
         }
       ],
       "cheapest": {
-        "store": "Quality Egypt",
-        "price": 29824.56,
+        "store": "نون",
+        "price": 42355,
         "currency": "EGP",
         "in_stock": true,
-        "url": "https://www.qualityeg.com/shop/83k100qped-lenovo-ideapad-slim-3-15irh10-laptop-intel-ci5-13420h-16gb-ram-512gb-ssd-intel-uhd-graphics-15-3-inch-wuxga-blue-bag-mouse-dos-2-years-4604",
-        "source": "sa3arly.com"
+        "url": "https://ts3era.com/product/lenovo-ideapad-slim-3-15irh10-16-512gb/",
+        "source": "ts3era.com"
       }
     },
     {
