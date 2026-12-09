@@ -78,5 +78,15 @@
     "cheapest_price": 42355,
     "currency": "EGP",
     "offers": "نون:42355"
+  },
+  {
+    "date": "2026-12-09",
+    "ts": "2026-12-09T19:44:24.879Z",
+    "id": "galaxy-s25-ultra-512-titanium-grey",
+    "name": "سامسونج جالاكسي S25 ألترا 512 جيجا — رمادي تيتانيوم",
+    "cheapest_store": "راية شوب",
+    "cheapest_price": 73999,
+    "currency": "EGP",
+    "offers": "راية شوب:73999"
   }
 ]
