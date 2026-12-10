@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:44:24.879Z",
+  "updated_at": "2026-12-10T12:08:00.587Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -43,7 +43,7 @@
           "store": "راية شوب",
           "price": 73999,
           "currency": "EGP",
-          "in_stock": true,
+          "in_stock": false,
           "url": "https://www.rayashop.com/en/samsung-galaxy-s25-ultra-single-sim-512gb-12gb-ram-5g-titanium-grey-galaxys25ultra-512-12gb-5g-titaniumgrey-tbarak-2",
           "source": "rayashop.com"
         }
@@ -52,7 +52,7 @@
         "store": "راية شوب",
         "price": 73999,
         "currency": "EGP",
-        "in_stock": true,
+        "in_stock": false,
         "url": "https://www.rayashop.com/en/samsung-galaxy-s25-ultra-single-sim-512gb-12gb-ram-5g-titanium-grey-galaxys25ultra-512-12gb-5g-titaniumgrey-tbarak-2",
         "source": "rayashop.com"
       }
