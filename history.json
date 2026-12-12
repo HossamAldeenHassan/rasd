@@ -88,5 +88,25 @@
     "cheapest_price": 73999,
     "currency": "EGP",
     "offers": "راية شوب:73999"
+  },
+  {
+    "date": "2026-12-12",
+    "ts": "2026-12-12T21:18:38.171Z",
+    "id": "galaxy-s25-ultra-512-titanium-grey",
+    "name": "سامسونج جالاكسي S25 ألترا 512 جيجا — رمادي تيتانيوم",
+    "cheapest_store": "نون",
+    "cheapest_price": 70499,
+    "currency": "EGP",
+    "offers": "نون:70499|أمازون:72990|راية شوب:73999"
+  },
+  {
+    "date": "2026-12-12",
+    "ts": "2026-12-12T21:18:38.171Z",
+    "id": "galaxy-a17-lte-8-256",
+    "name": "سامسونج جالاكسي A17 LTE — 8 جيجا رام / 256 جيجا",
+    "cheapest_store": "أمازون",
+    "cheapest_price": 16699,
+    "currency": "EGP",
+    "offers": "أمازون:16699|نون:18413"
   }
 ]
