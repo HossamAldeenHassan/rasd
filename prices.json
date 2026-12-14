@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:57:59.058Z",
+  "updated_at": "2026-12-14T23:56:32.085Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -40,7 +40,7 @@
       "offers": [
         {
           "store": "نون",
-          "price": 70499,
+          "price": 71700,
           "currency": "EGP",
           "in_stock": true,
           "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/",
@@ -65,7 +65,7 @@
       ],
       "cheapest": {
         "store": "نون",
-        "price": 70499,
+        "price": 71700,
         "currency": "EGP",
         "in_stock": true,
         "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/",
