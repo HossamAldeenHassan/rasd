@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:56:32.085Z",
+  "updated_at": "2026-12-15T17:58:14.629Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -16,7 +16,7 @@
           "store": "راية شوب",
           "price": 99999,
           "currency": "EGP",
-          "in_stock": false,
+          "in_stock": true,
           "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
           "source": "rayashop.com"
         }
@@ -25,7 +25,7 @@
         "store": "راية شوب",
         "price": 99999,
         "currency": "EGP",
-        "in_stock": false,
+        "in_stock": true,
         "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
         "source": "rayashop.com"
       }
