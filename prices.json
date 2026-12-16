@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:58:14.629Z",
+  "updated_at": "2026-12-16T08:23:04.421Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -47,20 +47,20 @@
           "source": "ts3era.com"
         },
         {
-          "store": "أمازون",
-          "price": 72990,
-          "currency": "EGP",
-          "in_stock": true,
-          "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/",
-          "source": "ts3era.com"
-        },
-        {
           "store": "راية شوب",
           "price": 73999,
           "currency": "EGP",
           "in_stock": false,
           "url": "https://www.rayashop.com/en/samsung-galaxy-s25-ultra-single-sim-512gb-12gb-ram-5g-titanium-grey-galaxys25ultra-512-12gb-5g-titaniumgrey-tbarak-2",
           "source": "rayashop.com"
+        },
+        {
+          "store": "أمازون",
+          "price": 75303,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/",
+          "source": "ts3era.com"
         }
       ],
       "cheapest": {
@@ -133,6 +133,14 @@
           "in_stock": true,
           "url": "https://ts3era.com/product/lenovo-ideapad-slim-3-15irh10-16-512gb/",
           "source": "ts3era.com"
+        },
+        {
+          "store": "أمازون",
+          "price": 47900,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://ts3era.com/product/lenovo-ideapad-slim-3-15irh10-16-512gb/",
+          "source": "ts3era.com"
         }
       ],
       "cheapest": {
@@ -148,7 +156,7 @@
       "id": "amd-ryzen-5-5500",
       "name": "معالج AMD Ryzen 5 5500 — 6 أنوية AM4",
       "url": "https://elbadrgroupeg.store/cpu/amd-ryzen-5-5500-ryzen-5-5000-series-6-core-socket-am4-65w-desktop-processor",
-      "image": "https://elbadrgroupeg.store/image/cache/catalog/amd/CWy7ayJ2fmzdba7FVhL5FAGSJcebrq3FcwTdrbJ-1280x960.jpg",
+      "image": "https://elbadrgroupeg.store/image/cache/catalog/amd/CWy7ayJ2fmzdba7FVhL5FAGSJcebrq3FcwTdrbJ-1280x960.jpg.webp",
       "status": "ok",
       "title": "AMD Ryzen 5 5500 - Ryzen 5 5000 Series 6-Core Socket AM4 65W Desktop Processor",
       "offers": [
