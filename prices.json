@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:53:32.554Z",
+  "updated_at": "2026-12-20T11:24:56.913Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -9,7 +9,6 @@
       "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
       "image": "https://prod-fastly.rayashop.com/media/catalog/product/cache/4e49ac3a70c0b98a165f3fa6633ffee1/r/r/rrmsnidmijpbos0lnjsf_yzrj95mcudjdq4cb.jpg",
       "status": "ok",
-      "note": "sa3arly.com: HTTP 403",
       "title": "Apple iPhone 17 Pro Max Single SIM & eSIM, 256GB, 12GB RAM, 5G - Deep Blue",
       "offers": [
         {
@@ -110,10 +109,9 @@
       "id": "airpods-4-anc",
       "name": "آبل إيربودز 4 بعزل الضوضاء (ANC)",
       "url": "https://sa3arly.com/products/apple-airpods-4-var-8062ef91cb31ca",
-      "image": null,
-      "status": "http-403",
-      "note": "sa3arly.com: HTTP 403",
-      "title": "آبل إيربودز 4 بعزل الضوضاء (ANC)",
+      "image": "https://sa3arly.com/img/VAR-8062EF91CB31CA?v=20261219120816",
+      "status": "no-price",
+      "title": "Apple AirPods 4 · White",
       "offers": [],
       "cheapest": null
     },
@@ -123,8 +121,7 @@
       "url": "https://sa3arly.com/products/lenovo-ideapad-slim-3-15irh10-var-dc24219174a0f6",
       "image": "https://ts3era.b-cdn.net/wp-content/uploads/2026/11/lenovoideapadslim315irh10corei7-13620h16gbram512gbssdintel.jpg",
       "status": "ok",
-      "note": "sa3arly.com: HTTP 403",
-      "title": "Lenovo Ideapad Slim 3 15IRH10 16/512GB لينوفو 3 سعر ومواصفات في مصر",
+      "title": "Lenovo IdeaPad Slim 3 15IRH10 · 16/512GB · Cosmic Blue",
       "offers": [
         {
           "store": "أمازون",
