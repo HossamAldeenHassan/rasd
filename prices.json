@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:51:19.715Z",
+  "updated_at": "2026-12-21T23:55:31.298Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -86,14 +86,6 @@
           "in_stock": true,
           "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
           "source": "ts3era.com"
-        },
-        {
-          "store": "نون",
-          "price": 18413,
-          "currency": "EGP",
-          "in_stock": true,
-          "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
-          "source": "ts3era.com"
         }
       ],
       "cheapest": {
@@ -125,7 +117,7 @@
       "offers": [
         {
           "store": "أمازون",
-          "price": 47900,
+          "price": 44444,
           "currency": "EGP",
           "in_stock": true,
           "url": "https://ts3era.com/product/lenovo-ideapad-slim-3-15irh10-16-512gb/",
@@ -134,7 +126,7 @@
       ],
       "cheapest": {
         "store": "أمازون",
-        "price": 47900,
+        "price": 44444,
         "currency": "EGP",
         "in_stock": true,
         "url": "https://ts3era.com/product/lenovo-ideapad-slim-3-15irh10-16-512gb/",

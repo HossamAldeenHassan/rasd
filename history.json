@@ -158,5 +158,15 @@
     "cheapest_price": 16683.43,
     "currency": "EGP",
     "offers": "أمازون:16683.43|نون:18413"
+  },
+  {
+    "date": "2026-12-21",
+    "ts": "2026-12-21T23:55:31.298Z",
+    "id": "lenovo-ideapad-slim-3-15irh10-i5-16-512",
+    "name": "لينوفو IdeaPad Slim 3 15IRH10 — i5-13420H / 16 جيجا / 512 SSD",
+    "cheapest_store": "أمازون",
+    "cheapest_price": 44444,
+    "currency": "EGP",
+    "offers": "أمازون:44444"
   }
 ]
