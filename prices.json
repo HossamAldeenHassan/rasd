@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:56:14.204Z",
+  "updated_at": "2026-12-21T03:12:28.419Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -81,7 +81,7 @@
       "offers": [
         {
           "store": "أمازون",
-          "price": 16699,
+          "price": 16683.43,
           "currency": "EGP",
           "in_stock": true,
           "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
@@ -98,7 +98,7 @@
       ],
       "cheapest": {
         "store": "أمازون",
-        "price": 16699,
+        "price": 16683.43,
         "currency": "EGP",
         "in_stock": true,
         "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
@@ -109,7 +109,7 @@
       "id": "airpods-4-anc",
       "name": "آبل إيربودز 4 بعزل الضوضاء (ANC)",
       "url": "https://sa3arly.com/products/apple-airpods-4-var-8062ef91cb31ca",
-      "image": "https://sa3arly.com/img/VAR-8062EF91CB31CA?v=20261219120816",
+      "image": "https://sa3arly.com/img/VAR-758E614E4F8145?v=20261219115702",
       "status": "no-price",
       "title": "Apple AirPods 4 · White",
       "offers": [],
