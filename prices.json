@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:54:02.717Z",
+  "updated_at": "2026-12-23T22:25:45.012Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -81,7 +81,7 @@
       "offers": [
         {
           "store": "أمازون",
-          "price": 16683.43,
+          "price": 16698,
           "currency": "EGP",
           "in_stock": true,
           "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
@@ -90,7 +90,7 @@
       ],
       "cheapest": {
         "store": "أمازون",
-        "price": 16683.43,
+        "price": 16698,
         "currency": "EGP",
         "in_stock": true,
         "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
@@ -113,7 +113,7 @@
       "url": "https://sa3arly.com/products/lenovo-ideapad-slim-3-15irh10-var-dc24219174a0f6",
       "image": "https://sa3arly.com/img/VAR-DC24219174A0F6?v=20261223110250",
       "status": "ok",
-      "title": "Lenovo Ideapad Slim 3 15IRH10 16/512GB لينوفو 3 سعر ومواصفات في مصر",
+      "title": "Lenovo IdeaPad Slim 3 15IRH10 · 16/512GB · Cosmic Blue",
       "offers": [
         {
           "store": "أمازون",
