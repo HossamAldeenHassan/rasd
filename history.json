@@ -208,5 +208,15 @@
     "cheapest_price": 44440,
     "currency": "EGP",
     "offers": "أمازون:44440"
+  },
+  {
+    "date": "2026-12-24",
+    "ts": "2026-12-24T22:21:40.053Z",
+    "id": "iphone-17-pro-max-256-deep-blue",
+    "name": "آيفون 17 برو ماكس 256 جيجا — أزرق غامق",
+    "cheapest_store": "راية شوب",
+    "cheapest_price": 95999,
+    "currency": "EGP",
+    "offers": "راية شوب:95999"
   }
 ]
