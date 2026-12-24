@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:11:30.746Z",
+  "updated_at": "2026-12-24T12:58:19.001Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -117,7 +117,7 @@
       "offers": [
         {
           "store": "أمازون",
-          "price": 44444,
+          "price": 44440,
           "currency": "EGP",
           "in_stock": true,
           "url": "https://ts3era.com/product/lenovo-ideapad-slim-3-15irh10-16-512gb/",
@@ -126,7 +126,7 @@
       ],
       "cheapest": {
         "store": "أمازون",
-        "price": 44444,
+        "price": 44440,
         "currency": "EGP",
         "in_stock": true,
         "url": "https://ts3era.com/product/lenovo-ideapad-slim-3-15irh10-16-512gb/",
