@@ -258,5 +258,25 @@
     "cheapest_price": 17165.33,
     "currency": "EGP",
     "offers": "أمازون:17165.33"
+  },
+  {
+    "date": "2026-12-29",
+    "ts": "2026-12-29T22:57:14.275Z",
+    "id": "iphone-17-pro-max-256-deep-blue",
+    "name": "آيفون 17 برو ماكس 256 جيجا — أزرق غامق",
+    "cheapest_store": "راية شوب",
+    "cheapest_price": 97777,
+    "currency": "EGP",
+    "offers": "راية شوب:97777"
+  },
+  {
+    "date": "2026-12-29",
+    "ts": "2026-12-29T22:57:14.275Z",
+    "id": "galaxy-s25-ultra-512-titanium-grey",
+    "name": "سامسونج جالاكسي S25 ألترا 512 جيجا — رمادي تيتانيوم",
+    "cheapest_store": "نون",
+    "cheapest_price": 71999,
+    "currency": "EGP",
+    "offers": "نون:71999|أمازون:73360|راية شوب:74999"
   }
 ]

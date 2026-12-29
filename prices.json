@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:15:44.258Z",
+  "updated_at": "2026-12-29T22:57:14.275Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -13,7 +13,7 @@
       "offers": [
         {
           "store": "راية شوب",
-          "price": 95999,
+          "price": 97777,
           "currency": "EGP",
           "in_stock": true,
           "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
@@ -22,7 +22,7 @@
       ],
       "cheapest": {
         "store": "راية شوب",
-        "price": 95999,
+        "price": 97777,
         "currency": "EGP",
         "in_stock": true,
         "url": "https://www.rayashop.com/en/apple-iphone-17-pro-max-single-sim-esim-256gb-12gb-ram-5g-deep-blue-mfyp4af-a",
@@ -38,14 +38,6 @@
       "title": "SAMSUNG Galaxy S25 Ultra Single SIM & eSIM, 512GB, 12GB RAM, 5G - Titanium Grey",
       "offers": [
         {
-          "store": "راية شوب",
-          "price": 71777,
-          "currency": "EGP",
-          "in_stock": false,
-          "url": "https://www.rayashop.com/en/samsung-galaxy-s25-ultra-single-sim-512gb-12gb-ram-5g-titanium-grey-galaxys25ultra-512-12gb-5g-titaniumgrey-tbarak-2",
-          "source": "rayashop.com"
-        },
-        {
           "store": "نون",
           "price": 71999,
           "currency": "EGP",
@@ -60,15 +52,23 @@
           "in_stock": true,
           "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/",
           "source": "ts3era.com"
+        },
+        {
+          "store": "راية شوب",
+          "price": 74999,
+          "currency": "EGP",
+          "in_stock": false,
+          "url": "https://www.rayashop.com/en/samsung-galaxy-s25-ultra-single-sim-512gb-12gb-ram-5g-titanium-grey-galaxys25ultra-512-12gb-5g-titaniumgrey-tbarak-2",
+          "source": "rayashop.com"
         }
       ],
       "cheapest": {
-        "store": "راية شوب",
-        "price": 71777,
+        "store": "نون",
+        "price": 71999,
         "currency": "EGP",
-        "in_stock": false,
-        "url": "https://www.rayashop.com/en/samsung-galaxy-s25-ultra-single-sim-512gb-12gb-ram-5g-titanium-grey-galaxys25ultra-512-12gb-5g-titaniumgrey-tbarak-2",
-        "source": "rayashop.com"
+        "in_stock": true,
+        "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/",
+        "source": "ts3era.com"
       }
     },
     {
