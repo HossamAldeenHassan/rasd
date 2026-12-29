@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:22:51.003Z",
+  "updated_at": "2026-12-29T14:15:44.258Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -55,7 +55,7 @@
         },
         {
           "store": "أمازون",
-          "price": 75303,
+          "price": 73360,
           "currency": "EGP",
           "in_stock": true,
           "url": "https://ts3era.com/product/samsung-galaxy-s25-ultra-12-512gb/",
@@ -81,7 +81,7 @@
       "offers": [
         {
           "store": "أمازون",
-          "price": 16698,
+          "price": 17165.33,
           "currency": "EGP",
           "in_stock": true,
           "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
@@ -90,7 +90,7 @@
       ],
       "cheapest": {
         "store": "أمازون",
-        "price": 16698,
+        "price": 17165.33,
         "currency": "EGP",
         "in_stock": true,
         "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
