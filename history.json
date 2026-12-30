@@ -278,5 +278,15 @@
     "cheapest_price": 71999,
     "currency": "EGP",
     "offers": "نون:71999|أمازون:73360|راية شوب:74999"
+  },
+  {
+    "date": "2026-12-30",
+    "ts": "2026-12-30T04:13:34.053Z",
+    "id": "galaxy-a17-lte-8-256",
+    "name": "سامسونج جالاكسي A17 LTE — 8 جيجا رام / 256 جيجا",
+    "cheapest_store": "أمازون",
+    "cheapest_price": 17559,
+    "currency": "EGP",
+    "offers": "أمازون:17559"
   }
 ]
