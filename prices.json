@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:41:25.578Z",
+  "updated_at": "2027-01-01T14:12:43.093Z",
   "source": "multi",
   "note": "أرخص سعر لكل منتج مع كل العروض اللي اتقرأت. status مش ok معناها القراءة فشلت — مفيش سعر مخترع.",
   "products": [
@@ -80,6 +80,14 @@
       "title": "Samsung Galaxy A17 LTE 8/256GB سامسونج جالاكسي A17",
       "offers": [
         {
+          "store": "نون",
+          "price": 17466,
+          "currency": "EGP",
+          "in_stock": true,
+          "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
+          "source": "ts3era.com"
+        },
+        {
           "store": "أمازون",
           "price": 17559,
           "currency": "EGP",
@@ -89,8 +97,8 @@
         }
       ],
       "cheapest": {
-        "store": "أمازون",
-        "price": 17559,
+        "store": "نون",
+        "price": 17466,
         "currency": "EGP",
         "in_stock": true,
         "url": "https://ts3era.com/product/samsung-galaxy-a17-lte-8-256gb/",
